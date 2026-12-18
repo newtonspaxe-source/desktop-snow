@@ -13,7 +13,7 @@ A lightweight, click-through winter snowfall overlay for Windows that lets soft 
 ---
 
 ## 🚀 Download & Run
-1. 1. Download **`DesktopSnow.exe`** from the [Latest Release](https://github.com/newtonspaxe-source/desktop-snow).
+1. Download **`DesktopSnow.exe`** from the [Latest Release](https://github.com/newtonspaxe-source/desktop-snow/releases/tag/v1.0.0).
 2. Double-click **`DesktopSnow.exe`** to start the snow immediately.
 
 ### 🛡️ Windows SmartScreen Note (First Run)
