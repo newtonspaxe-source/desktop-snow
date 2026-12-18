@@ -13,7 +13,7 @@ A lightweight, click-through winter snowfall overlay for Windows that lets soft 
 ---
 
 ## 🚀 Download & Run
-1. Download **`DesktopSnow.exe`** from the [Latest Release](https://github.com).
+1. 1. Download **`DesktopSnow.exe`** from the [Latest Release](https://github.com/newtonspaxe-source/desktop-snow).
 2. Double-click **`DesktopSnow.exe`** to start the snow immediately.
 
 ### 🛡️ Windows SmartScreen Note (First Run)
@@ -39,6 +39,6 @@ Because `DesktopSnow.exe` is an independent open-source build without a paid Mic
 If you want to customize snowflake count, crystal ratio, or snow pile speed in `CONFIG`:
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirement.txt
 python snow_overlay.py
 ```
